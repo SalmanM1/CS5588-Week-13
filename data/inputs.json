@@ -1,0 +1,40 @@
+{
+  "description": "Structured inputs for the AI Animal Care & Pet Health Visualization pipeline. Each item describes a controlled scenario the system must visualize as an AI-generated educational illustration.",
+  "scenarios": [
+    {
+      "id": "S1",
+      "animal_type": "dog",
+      "breed": "Golden Retriever",
+      "condition": "healthy adult, alert posture, glossy coat",
+      "environment": "sunlit veterinary clinic exam room"
+    },
+    {
+      "id": "S2",
+      "animal_type": "dog",
+      "breed": "French Bulldog",
+      "condition": "mild skin irritation on the back, calm demeanor",
+      "environment": "veterinary dermatology consultation table"
+    },
+    {
+      "id": "S3",
+      "animal_type": "cat",
+      "breed": "Maine Coon",
+      "condition": "post-grooming, well-hydrated, relaxed",
+      "environment": "modern animal care studio with soft lighting"
+    },
+    {
+      "id": "S4",
+      "animal_type": "cat",
+      "breed": "Siamese",
+      "condition": "recovering from minor surgery, wearing soft recovery collar",
+      "environment": "cozy home recovery area with a padded bed"
+    },
+    {
+      "id": "S5",
+      "animal_type": "rabbit",
+      "breed": "Holland Lop",
+      "condition": "healthy juvenile, ears perked up",
+      "environment": "indoor pet enclosure with hay and chew toys"
+    }
+  ]
+}
